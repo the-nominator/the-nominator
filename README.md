@@ -43,6 +43,16 @@
 
 [SPOKEIST](https://github.com/spokeist) - PONYTOWN'S SPOKEISHERE (MCYT)
 
-[STRAYYCATS](https://github.com/strayycats) - PONYTOWN'S MAPICC (MCYT)
+[STRAYYCATS](https://github.com/strayycats) - PONYTOWN'S MAPICC (MCYT) who is also a fat chud
 
 [APPLEEPI3](https://github.com/Appleepi3) - PONYTOWN'S ELLIOT (ROBLOX? FORSAKEN? bro didnt specify)
+
+[ANN1HILATION](https://github.com/ann1hilation) - PONYTOWN'S TYLER DURDEN (FIGHT CLUB)
+
+[THETULTIMATEKOHAMSTER](https://github.com/theultimatekohamster) - PONYTOWN'S ITRAPPED (ROBLOX i assume. it didnt specify)
+
+[CUTIEFUI](https://github.com/cutiefui) - PONYTOWN'S PLANET LORD AND SHARPNESS (BOTH FROM MCYT)
+
+[SP2KE](https://github.com/sp2ke) - PONYTOWN'S MATT (THE DIRTIES 2013), RICHYDUDE2001 (WONDERLAND.JAR) AND LELAND COYLE (OUTLAST TRIALS)
+
+[KAYLEIGHJUDAS](https://github.com/KayleighJudas) - PONYTOWN'S VIKTOR (ARCANE) AND MACHINE HERALD (LEAGUE OF LEGENDS)
