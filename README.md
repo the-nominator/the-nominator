@@ -19,4 +19,4 @@
 
 [OMI-LOVER](https://github.com/Omi-lover) - PONYTOWN'S ROOM (BOISVERT) AND SAM (LOOK OUTSIDE)
 
-[CHEMICALSHOT](https://github.com/chemicalshot) - PONYTOWN'S WEEMBU (UNSTABLE SMP) AND DESSA (DANDY'S WORLD)
+[CHEMICALSHOT](https://github.com/chemicalshot) - PONYTOWN'S WEEMBU (UNSTABLE SMP) AND DESSA (DANDY'S WORLD) a fat chud also
