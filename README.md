@@ -22,3 +22,21 @@
 [CHEMICALSHOT](https://github.com/chemicalshot) - PONYTOWN'S WEEMBU (UNSTABLE SMP) AND DESSA (DANDY'S WORLD) a fat chud also
 
 [FLORAISONS](https://github.com/FLORAISONS) - PONYTOWN'S DUSEKKAR (ROBLOX)
+
+[DR-VANTA](https://github.com/dr-vanta) - PONYTOWN'S DR VANTA (LOOMIAN LEGACY), LANCE (FORSAKEN) AND BLU (PUZZLEHEADS) and another fat chud
+
+[SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) - PONYTOWN'S MAFIOSO (FORSAKEN)
+
+[PASTELLCLOUDYY](https://github.com/pastellcloudyy) - PONYTOWN'S PRETENCE (DIE OF DEATH), SHADOW (NO MERCY THE GAMESHOW) AND CHATTERBOX (CONFINEMENT)
+
+[STAR-EMPLOYEE](https://github.com/star-employee) - PONYTOWN'S XYRA (GAME OF EVIL) AND VINESTAFF (PHIGHTING!) this ones a fat chud as well
+
+[VIIMSEY](https://github.com/viimsey) - PONYTOWN'S ASHSWAG (MCYT), JOHN DOE (ANY/ALL ROBLOX ITERATIONS) AND LUKA (MIRACULOUS: TALES OF LADY BUG AND CAT NOIR)
+
+[COINSFLIPS](https://github.com/coinsflips) - PONYTOWN'S CHANCE (FORSAKEN) whos another fat chud that happens to like gambling
+
+[EARL-GREY-MP4](https://github.com/earl-grey-mp4) - PONYTOWN'S MEQUOT (DIE OF DEATH) AND CONTRACTEE (FORSAKEN)
+
+[SYMPTOMS-OF-DEVOTION](https://github.com/Symptoms-of-Devotion) - PONYTOWN'S DR. KIT (SYMPTOMS OF DEVOTION)
+
+[OLGASINXER](https://github.com/OlgaSinxer) - PONYTOWN'S USER (DECODEDCOLLECTIVE)
