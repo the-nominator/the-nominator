@@ -40,3 +40,9 @@
 [SYMPTOMS-OF-DEVOTION](https://github.com/Symptoms-of-Devotion) - PONYTOWN'S DR. KIT (SYMPTOMS OF DEVOTION)
 
 [OLGASINXER](https://github.com/OlgaSinxer) - PONYTOWN'S USER (DECODEDCOLLECTIVE)
+
+[SPOKEIST](https://github.com/spokeist) - PONYTOWN'S SPOKEISHERE (MCYT)
+
+[STRAYYCATS](https://github.com/strayycats) - PONYTOWN'S MAPICC (MCYT)
+
+[APPLEEPI3](https://github.com/Appleepi3) - PONYTOWN'S ELLIOT (ROBLOX? FORSAKEN? bro didnt specify)
