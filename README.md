@@ -14,3 +14,9 @@
 
 # THE NOMINATOR'S MEDALS
 [RAKVIYEM](https://github.com/rakviyem) - PONYTOWN'S SKYFIRE (TRANSFORMERS) and a fat chud
+
+[SUPREME-ANGEL](https://github.com/Supreme-Angel) - PONYTOWN'S GABRIEL AND MINOS PRIME (ULTRAKILL)
+
+[OMI-LOVER](https://github.com/Omi-lover) - PONYTOWN'S ROOM (BOISVERT) AND SAM (LOOK OUTSIDE)
+
+[CHEMICALSHOT](https://github.com/chemicalshot) - PONYTOWN'S WEEMBU (UNSTABLE SMP) AND DESSA (DANDY'S WORLD)
