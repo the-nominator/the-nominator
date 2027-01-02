@@ -3,10 +3,10 @@
 <p align="center">
   im the nominator. collect my nominations.
 <p align="center">
-  heres a small image of the mascot.
+  the mascot's name is The Nominator.
 
   <p align="center">
-    <img height="100" alt="image" src="https://i.imgur.com/j4vCdZ4.png" />
+    <img height="250" alt="image" src="https://i.imgur.com/temQiP8.png" />
     <div align="center">
   
 [nominate here](https://the-nominator.straw.page) or [report a bad apple we nominated without our knowledge](https://the-nominators.atabook.org)
@@ -76,3 +76,9 @@
 [T0R4X](https://github.com/T0R4X) - PONYTOWN'S MEDIC (TF2), MICHAEL (VIRUSVERSE) AND TRUMAN BURBANK (TRUMAN SHOW)
 
 [PLANTICNURII](https://github.com/PlanticNurii) - PONYTOWN'S NOOB (ROBLOX in general)
+
+[DREAMSANDRJX](https://github.com/DreamsAndRJX) - PONYTOWN'S GARY (SLENDYTUBBIES), PO (SLENDY/TELETUBBIES) AND PUSHEEN (do i really need to put anything here? come on. you guys know pusheen.)
+
+[MOBISMISSINGID](https://github.com/MobIsmissingID) - PONYTOWN'S YOURMIND/MINDMANLOL954 (WONDERLAND.JAR) AND ROFLCRAFT (OTHERWORLD.JAR)
+
+[TRUEADVESARY](https://github.com/TrueAdvesary) - PONYTOWN'S 1X1X1X1 (ROBLOX)
